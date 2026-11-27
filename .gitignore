@@ -1,0 +1,26 @@
+
+# Dataset
+dataset/
+
+# Generated outputs
+outputs/
+
+# Test media
+test_images/
+test_videos/
+cropped_face.jpg
+
+# Model weights (if large)
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
